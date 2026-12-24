@@ -3,7 +3,7 @@
 
 <br>
 
-# Version: 1.0 - 24 December 2025 - [![Github Downloads (total)](https://img.shields.io/github/downloads/https://github.com/BlackApple62/SDRSharp-SignalHistory-Plugin/1.0/total.svg)](https://github.com/BlackApple62/SDRSharp-SignalHistory-Plugin/releases/download/1.0/SDRSharp.Plugin.SignalHistory.zip)
+# Version: 1.0 - 24 December 2025 - [![Github Downloads (total)](https://img.shields.io/github/downloads/BlackApple62/SDRSharp-SignalHistory-Plugin/1.0/total.svg)](https://github.com/BlackApple62/SDRSharp-SignalHistory-Plugin/releases/download/1.0/SDRSharp.Plugin.SignalHistory.zip)
 
 **NOTE:**
 <br>
